@@ -1,0 +1,8 @@
+# private or working files
+*.docx
+*.pptx
+Instructions_*.pdf
+Portfolio Assignment Checklist.pdf
+desktop.ini
+Cets/
+illustrations_dark*/
