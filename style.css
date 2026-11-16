@@ -159,3 +159,23 @@ h1 span { display: block; }
   .hero__actions .btn { flex: 1 1 100%; }
   .scroll { display: none; }
 }
+
+/* ---------- Sections ---------- */
+.section { padding: 88px 0; border-top: 1px solid var(--line); }
+h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.15; margin-bottom: 28px; }
+h2::after { content: ""; display: block; width: 72px; height: 10px; margin-top: 8px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 10'%3E%3Cpath d='M2 7C16 2 30 3 40 6s20 2 30-3' fill='none' stroke='%2384CC16' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
+h3 { font-size: 19px; line-height: 1.35; margin-bottom: 8px; }
+.section p { color: var(--body); margin-bottom: 14px; }
+.section p b { color: var(--text); }
+.section p a:not(.btn), .contact a:hover { color: var(--lime); }
+.section p a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.card { background: var(--surface); border-radius: 24px; padding: 28px; }
+.kicker { font-size: 13px; font-weight: 700; }
+.section p.kicker { color: var(--lime); margin-bottom: 4px; }
+.split { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: center; }
+.split--even { grid-template-columns: 1fr 1fr; align-items: start; gap: 24px; }
+.art { width: 100%; height: auto; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); font-size: 13px; }
