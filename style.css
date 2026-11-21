@@ -179,3 +179,8 @@ h3 { font-size: 19px; line-height: 1.35; margin-bottom: 8px; }
 .art { width: 100%; height: auto; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags li { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); font-size: 13px; }
+.skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+.skills li { display: flex; flex-direction: column; padding: 20px; border-radius: var(--radius); }
+.skills span { font-size: 13px; color: var(--lime); }
+.sub { margin: 36px 0 14px; }
+
