@@ -184,3 +184,12 @@ h3 { font-size: 19px; line-height: 1.35; margin-bottom: 8px; }
 .skills span { font-size: 13px; color: var(--lime); }
 .sub { margin: 36px 0 14px; }
 
+.projects { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px; }
+.project { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.project__shot { height: 260px; background: var(--bg); margin: 12px 12px 0; border-radius: 16px; overflow: hidden; }
+.project__shot img { width: 100%; height: 100%; object-fit: contain; }
+.project__body { padding: 24px 28px; display: flex; flex-direction: column; flex: 1; font-size: 15px; }
+.project__body .tags { margin-top: auto; }
+.section p.links { display: flex; flex-wrap: wrap; gap: 24px; margin: 18px 0 0; font-weight: 700; }
+.links a { padding: 10px 0; }
+
