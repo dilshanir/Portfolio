@@ -200,3 +200,7 @@ h3 { font-size: 19px; line-height: 1.35; margin-bottom: 8px; }
 .cert h3 { font-size: 15px; }
 .more { display: inline-block; padding: 8px 0; color: var(--lime); font-weight: 700; }
 
+.timeline { list-style: none; padding: 0; max-width: 760px; }
+.timeline li { position: relative; padding: 0 0 24px 32px; border-left: 2px solid var(--line); }
+.timeline li::before { content: ""; position: absolute; left: -8px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: var(--lime); }
+
