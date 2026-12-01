@@ -212,3 +212,13 @@ h3 { font-size: 19px; line-height: 1.35; margin-bottom: 8px; }
 .contact a { display: block; }
 .footer { padding: 32px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--body); text-align: center; }
 
+@media (min-width: 961px) and (max-width: 1150px) {
+  .nav__links a:not(.btn) { padding-inline: 8px; font-size: 14px; }
+  .nav__cta { display: none; }
+}
+@media (max-width: 960px) { .certs { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px) {
+  .section { padding: 64px 0; }
+  .split, .split--even, .projects, .certs { grid-template-columns: 1fr; }
+  .split > .art { max-width: 340px; margin-inline: auto; }
+}
