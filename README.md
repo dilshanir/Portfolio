@@ -28,4 +28,4 @@ You can also find me on [LinkedIn](https://www.linkedin.com/in/dilshani-rathnaya
 
 ## Thanks
 
-The font is [Poppins](https://fonts.google.com/specimen/Poppins), free under the SIL Open Font License. I built the site with help from Claude.
+The font is [Poppins](https://fonts.google.com/specimen/Poppins), free under the SIL Open Font License.
