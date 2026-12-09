@@ -2,7 +2,7 @@
 
 This is the code for my personal website. I'm a second-year ICT student at the University of Vavuniya, from Colombo, and I'm looking for a software or UI engineering internship in 2027.
 
-The site isn't online yet. To have a look, download this repo and open `index.html` in your browser. Nothing to install.
+**Live site:** https://dilshanir.github.io/Portfolio/
 
 ## What's on the site
 
