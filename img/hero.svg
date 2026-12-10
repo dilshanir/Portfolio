@@ -1,23 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="196 -2 432 530" width="432" height="530" role="img" aria-label="From sketch to shipped app: a wireframe on paper, code on a laptop and a finished task list on a phone">
-<g fill="none" stroke="#EDEFF2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-<!-- 1 plan: paper wireframe -->
-<g transform="rotate(-5 310 100)"><rect x="236" y="34" width="150" height="128" rx="8" fill="#23272F"/>
-<rect x="250" y="48" width="122" height="20" rx="4" stroke-dasharray="5 6"/><rect x="250" y="78" width="54" height="68" rx="4" stroke-dasharray="5 6"/>
-<path d="M316 86 H372 M316 102 H362 M316 118 H372 M316 134 H346"/></g>
-<text x="246" y="22" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="11" fill="#84CC16" stroke="none">01  PLAN</text>
-<path d="M404 80 C452 76 486 104 488 150" stroke="#84CC16" stroke-dasharray="2 9"/><path d="M479 142 L488 153 L496 141" stroke="#84CC16"/>
-<!-- 2 build: laptop with code -->
-<rect x="232" y="206" width="336" height="212" rx="14" fill="#23272F"/>
-<path d="M232 236 H568"/><circle cx="250" cy="221" r="4" fill="#84CC16" stroke="none"/><circle cx="264" cy="221" r="4" fill="#EDEFF2" stroke="none"/><circle cx="278" cy="221" r="4" fill="#EDEFF2" stroke="none"/>
-<rect x="254" y="256" width="46" height="6" rx="3" fill="#84CC16" opacity="1" stroke="none"/><rect x="308" y="256" width="88" height="6" rx="3" fill="#EDEFF2" opacity="1" stroke="none"/><rect x="270" y="276" width="70" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/><rect x="348" y="276" width="40" height="6" rx="3" fill="#84CC16" opacity="1" stroke="none"/><rect x="270" y="296" width="112" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/><rect x="286" y="316" width="58" height="6" rx="3" fill="#84CC16" opacity="1" stroke="none"/><rect x="352" y="316" width="50" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/><rect x="286" y="336" width="90" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/><rect x="270" y="356" width="42" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/><rect x="254" y="376" width="30" height="6" rx="3" fill="#84CC16" opacity="1" stroke="none"/>
-<path d="M208 418 H592 L576 440 H224 Z" fill="#23272F"/><path d="M370 419 C372 428 428 428 430 419"/>
-<text x="208" y="194" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="11" fill="#84CC16" stroke="none">02  BUILD</text>
-<!-- 3 ship: finished app on a phone -->
-<rect x="462" y="250" width="128" height="232" rx="22" fill="#111317"/><path d="M510 266 H542"/>
-<text x="480" y="296" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="11" fill="#EDEFF2" stroke="none">My Tasks</text>
-<rect x="480" y="318" width="18" height="18" rx="5" fill="#84CC16" stroke="none"/><path d="M484 327 l4 4 l7 -8" stroke="#111317"/><rect x="506" y="324" width="66" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/><rect x="480" y="350" width="18" height="18" rx="5" fill="#84CC16" stroke="none"/><path d="M484 359 l4 4 l7 -8" stroke="#111317"/><rect x="506" y="356" width="66" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/><rect x="480" y="382" width="18" height="18" rx="5" fill="#84CC16" stroke="none"/><path d="M484 391 l4 4 l7 -8" stroke="#111317"/><rect x="506" y="388" width="66" height="6" rx="3" fill="#EDEFF2" opacity="0.55" stroke="none"/>
-<rect x="480" y="414" width="18" height="18" rx="5"/><rect x="506" y="420" width="48" height="6" rx="3" fill="#EDEFF2" opacity="1" stroke="none"/>
-<circle cx="560" cy="452" r="14" fill="#84CC16" stroke="none"/><path d="M560 446 V458 M554 452 H566" stroke="#111317"/>
-<text x="478" y="506" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="11" fill="#84CC16" stroke="none">03  SHIP</text>
-<path d="M214 500 H440" opacity=".35"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="196 -2 432 530" width="432" height="530">
+  <g fill="none" stroke="#EDEFF2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- lamp -->
+    <path d="M300 -2 L300 70" stroke="#EDEFF2"/>
+    <path d="M265 104 C269 83 283 70 300 70 C317 70 331 83 335 104 Z" fill="#EDEFF2" stroke="#111317"/>
+    <path d="M290 104 Q300 117 310 104" fill="#EDEFF2" stroke="#111317"/>
+    <path d="M300 124 L300 136" stroke="#84CC16"/>
+    <path d="M281 118 L273 127" stroke="#84CC16"/>
+    <path d="M319 118 L327 127" stroke="#84CC16"/>
+    <!-- shelf -->
+    <path d="M478 112 L616 112" stroke="#EDEFF2"/>
+    <path d="M492 112 L492 126 M602 112 L602 126" stroke="#EDEFF2"/>
+    <rect x="488" y="60" width="14" height="52" rx="2" fill="#EDEFF2" stroke="#111317"/>
+    <rect x="502" y="68" width="14" height="44" rx="2" fill="#84CC16" stroke="#111317"/>
+    <rect x="516" y="56" width="12" height="56" rx="2" fill="#EDEFF2" stroke="#111317"/>
+    <path d="M531 112 L548 66 L561 71 L545 112 Z" fill="#EDEFF2" stroke="#111317"/>
+    <path d="M574 68 C568 52 571 40 582 30 C590 42 588 56 581 68" fill="#EDEFF2" stroke="#111317"/>
+    <path d="M580 70 C590 56 600 52 612 54 C608 66 598 72 586 74" fill="#EDEFF2" stroke="#111317"/>
+    <path d="M566 76 L598 76 L594 112 L570 112 Z" fill="#84CC16" stroke="#111317"/>
+    <!-- beanbag -->
+    <path d="M262 520 C244 470 250 382 296 330 C326 296 360 268 406 266 C458 264 502 298 528 350 C560 414 566 478 552 520 Z" fill="#23272F" stroke="#EDEFF2"/>
+    <path d="M300 352 C318 338 336 330 352 326" stroke-width="2.5" stroke="#84CC16"/>
+    <path d="M520 360 C528 380 534 400 536 418" stroke-width="2.5" stroke="#84CC16"/>
+    <!-- floor + mug -->
+    <path d="M200 520 L620 520" stroke="#EDEFF2"/>
+    <path d="M214 488 L244 488 L241 518 L217 518 Z" fill="#84CC16" stroke="#111317"/>
+    <path d="M244 495 C256 495 256 510 242 510" stroke="#EDEFF2"/>
+    <path d="M223 476 C219 470 227 466 223 460 M234 476 C230 470 238 466 234 460" stroke-width="2.5" stroke="#EDEFF2"/>
+    <!-- legs (cross-legged) -->
+    <path d="M318 436 C300 462 312 496 350 498 L460 498 C498 496 510 462 492 436 Z" fill="#111317" stroke="#EDEFF2"/>
+    <path d="M344 474 C380 464 430 464 466 474" stroke="#EDEFF2" stroke-width="3"/>
+    <path d="M298 488 C298 476 312 472 326 476 L344 482 C350 492 344 502 330 502 L306 502 C300 502 298 496 298 488 Z" fill="#84CC16" stroke="#111317"/>
+    <path d="M512 488 C512 476 498 472 484 476 L466 482 C460 492 466 502 480 502 L504 502 C510 502 512 496 512 488 Z" fill="#84CC16" stroke="#111317"/>
+    <!-- torso -->
+    <path d="M384 286 C354 290 332 302 324 320 L312 362 L338 368 L342 348 L344 432 L466 432 L468 348 L472 368 L498 362 L486 320 C478 300 456 290 426 286 Z" fill="#EDEFF2" stroke="#111317"/>
+    <!-- arms -->
+    <path d="M314 364 C310 388 316 410 332 420 L350 410 C342 396 338 384 338 370 Z" fill="#EDEFF2" stroke="#111317"/>
+    <path d="M496 364 C500 388 494 410 478 420 L460 410 C468 396 472 384 472 370 Z" fill="#EDEFF2" stroke="#111317"/>
+    <!-- neck -->
+    <path d="M395 266 L395 288 C399 292 411 292 415 288 L415 266" fill="#EDEFF2" stroke="#111317"/>
+    <!-- ears -->
+    <circle cx="360" cy="234" r="8" fill="#EDEFF2" stroke="#111317"/>
+    <circle cx="450" cy="234" r="8" fill="#EDEFF2" stroke="#111317"/>
+    <!-- face -->
+    <ellipse cx="405" cy="228" rx="41" ry="44" fill="#EDEFF2" stroke="#111317"/>
+    <!-- hair: short bob with side-swept fringe -->
+    <path d="M352 266 C340 222 346 174 405 170 C464 174 470 222 458 266 C452 270 446 270 442 266 C444 246 445 228 440 212 C424 218 400 216 384 200 C378 212 372 220 370 234 C368 248 368 258 368 266 C362 270 356 270 352 266 Z" fill="#111317" stroke="#EDEFF2"/>
+    <path d="M386 186 Q400 180 416 183" stroke="#EDEFF2" stroke-width="3"/>
+    <rect x="366" y="192" width="20" height="8" rx="4" fill="#84CC16" transform="rotate(-28 376 196)" stroke="#111317"/>
+    <!-- face details -->
+    <path d="M382 238 Q388 231 394 238" stroke="#111317"/>
+    <path d="M416 238 Q422 231 428 238" stroke="#111317"/>
+    <path d="M398 255 Q405 262 412 255" stroke-width="3" stroke="#111317"/>
+    <path d="M372.0 254.0 L375.0 248.0 M377.5 254.0 L380.5 248.0 M383.0 254.0 L386.0 248.0" fill="none" stroke="#84CC16" stroke-width="2.2"/><path d="M424.0 254.0 L427.0 248.0 M429.5 254.0 L432.5 248.0 M435.0 254.0 L438.0 248.0" fill="none" stroke="#84CC16" stroke-width="2.2"/><!-- laptop -->
+    <rect x="334" y="330" width="142" height="96" rx="8" fill="#EDEFF2" stroke="#111317"/>
+    <circle cx="405" cy="378" r="7" fill="#84CC16" stroke="#111317"/>
+    <rect x="320" y="424" width="170" height="11" rx="5" fill="#111317" stroke="#EDEFF2"/>
+    <ellipse cx="337" cy="402" rx="11" ry="9" fill="#EDEFF2" stroke="#111317"/>
+    <ellipse cx="473" cy="402" rx="11" ry="9" fill="#EDEFF2" stroke="#111317"/>
+    <!-- sparkles -->
+    <path d="M492 196 L492 216 M482 206 L502 206" stroke="#84CC16" stroke-width="3"/>
+    <path d="M318 238 L318 250 M312 244 L324 244" stroke="#84CC16" stroke-width="2.5"/>
+  </g>
+</svg>
