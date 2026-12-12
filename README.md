@@ -9,7 +9,7 @@ This is the code for my personal website. I'm a second-year ICT student at the U
 - A bit about me and where I'm heading
 - My degree and the courses I've taken
 - The tools I use, in plain words instead of percentage bars
-- Things I've built: PinMe, My Tasks, Mochi Pal and the Time-blocking Dashboard
+- Things I've built: PinMe, My Tasks and Mochi Pal
 - My certificates, activities, CV and how to reach me
 
 ## How it's made
