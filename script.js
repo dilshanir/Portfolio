@@ -27,3 +27,19 @@ const io = new IntersectionObserver(
   { rootMargin: "-45% 0px -50% 0px" }
 );
 sections.forEach((s) => io.observe(s));
+
+// mailto does nothing without a mail app, so also copy the address and say so.
+const toast = document.createElement("p");
+toast.className = "toast";
+toast.setAttribute("role", "status");
+document.body.append(toast);
+let toastTimer;
+document.querySelectorAll('a[href^="mailto:"]').forEach((a) => a.addEventListener("click", async () => {
+  const email = a.getAttribute("href").slice(7);
+  let message = "Email me at " + email;
+  try { await navigator.clipboard.writeText(email); message = "Email address copied: " + email; } catch {}
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 5000);
+}));

@@ -222,3 +222,6 @@ h3 { font-size: 19px; line-height: 1.35; margin-bottom: 8px; }
   .split, .split--even, .projects, .certs { grid-template-columns: 1fr; }
   .split > .art { max-width: 340px; margin-inline: auto; }
 }
+
+.toast { position: fixed; z-index: 20; left: 50%; bottom: 24px; translate: -50% 0; width: max-content; max-width: calc(100% - 32px); padding: 12px 20px; border-radius: var(--radius); background: var(--lime); color: var(--bg); font-size: 14px; font-weight: 700; overflow-wrap: anywhere; opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+.toast.show { opacity: 1; visibility: visible; }
