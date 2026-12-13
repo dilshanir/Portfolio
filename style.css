@@ -195,8 +195,7 @@ h3 { font-size: 19px; line-height: 1.35; margin-bottom: 8px; }
 
 .certs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .cert { padding: 14px; font-size: 14px; }
-.cert img, .cert__none { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 736; border-radius: 12px; margin-bottom: 14px; }
-.cert__none { display: grid; place-items: center; background: var(--bg); color: var(--lime); font-size: 44px; font-weight: 700; }
+.cert img { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 736; object-fit: contain; background: #fff; border-radius: 12px; margin-bottom: 14px; }
 .cert h3 { font-size: 15px; }
 .more { display: inline-block; padding: 8px 0; color: var(--lime); font-weight: 700; }
 
