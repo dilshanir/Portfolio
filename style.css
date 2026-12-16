@@ -85,7 +85,6 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   background: rgb(132 204 22 / .14); color: var(--lime);
   font-size: 13px; font-weight: 700;
 }
-.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); animation: pulse 2s infinite; }
 
 h1 { margin: 24px 0 8px; line-height: 1.02; letter-spacing: -2px; font-weight: 700; }
 h1 span { display: block; }
@@ -115,7 +114,6 @@ h1 span { display: block; }
 .scroll { position: absolute; bottom: 24px; left: 50%; translate: -50% 0; width: 26px; height: 42px; border: 2px solid var(--body); border-radius: 14px; }
 .scroll span { position: absolute; top: 8px; left: 50%; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: var(--lime); animation: scroll 1.8s infinite; }
 
-@keyframes pulse { 50% { box-shadow: 0 0 0 6px rgb(132 204 22 / .2); } }
 @keyframes scroll { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
 
 /* load-in */
